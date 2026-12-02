@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+>  This Plugin is merged to Monorepo Here -> https://github.com/vanpariyar/wordpress-plugins
+
 # Social Gallery Block
 
 [![Deploy](https://github.com/vanpariyar/gutenberg-instagram-post-grid/workflows/Deploy/badge.svg)](https://github.com/vanpariyar/gutenberg-instagram-post-grid/actions)
